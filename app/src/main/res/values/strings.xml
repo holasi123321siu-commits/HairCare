@@ -1,25 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
 
     <string name="app_name">HairCare</string>
 
-    <!-- Pantalla de bienvenida -->
+    <!-- Bienvenida -->
     <string name="welcome_title">Tu belleza, nuestra pasión</string>
     <string name="welcome_description">Descubre nuestros servicios de peluquería y reserva tus citas de forma rápida y sencilla.</string>
 
-    <!-- Pantalla de login -->
+    <!-- Login -->
     <string name="login_title">Bienvenido de nuevo</string>
     <string name="login_description">Inicia sesión en HairCare</string>
     <string name="login">Iniciar sesión</string>
     <string name="forgot_password">¿Olvidaste tu contraseña?</string>
 
-    <!-- Pantalla de registro -->
+    <!-- Registro -->
     <string name="register_title">Crear cuenta</string>
     <string name="register_description">Únete a HairCare y disfruta de nuestros servicios</string>
     <string name="register">Registrarse</string>
     <string name="name">Nombre</string>
     <string name="confirm_password">Confirmar contraseña</string>
 
-    <!-- Pantalla de recuperación -->
+    <!-- Recuperación -->
     <string name="recovery_title">Recuperar contraseña</string>
     <string name="recovery_description">Introduce tu correo electrónico para solicitar la recuperación de tu cuenta.</string>
     <string name="recovery">Solicitar recuperación</string>
@@ -30,7 +31,7 @@
     <string name="password">Contraseña</string>
     <string name="back">Volver</string>
 
-    <!-- Errores de validación -->
+    <!-- Validaciones -->
     <string name="error_name">Introduce tu nombre</string>
     <string name="error_email">Correo electrónico no válido</string>
     <string name="error_password">La contraseña debe tener al menos 8 caracteres</string>
@@ -42,11 +43,59 @@
     <string name="register_success">Formulario de registro válido</string>
     <string name="recovery_success">Solicitud de recuperación realizada</string>
 
-    <!-- Pantalla Home -->
-    <string name="home">Home</string>
-    <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
-
+    <!-- Home -->
+    <string name="home">Inicio</string>
     <string name="back_home">Volver al inicio</string>
+    <string name="hello_blank_fragment">Fragmento vacío</string>
+
+    <!-- Menús -->
+    <string name="products">Productos</string>
+    <string name="all_products">Todos</string>
+    <string name="favorites">Favoritos</string>
+    <string name="routine">Rutina</string>
+    <string name="contact">Contacto</string>
+    <string name="preferences">Preferencias</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="user">Usuario</string>
+    <string name="search">Buscar</string>
+    <string name="sort">Ordenar</string>
+    <string name="add_product">Añadir producto</string>
+    <string name="favorite_product">Marcar como favorito</string>
+    <string name="navigation_drawer_open">Abrir menú lateral</string>
+    <string name="navigation_drawer_close">Cerrar menú lateral</string>
+
+    <!-- Contacto -->
+    <string name="call">Llamar</string>
+    <string name="whatsapp">Enviar WhatsApp</string>
+    <string name="send_email">Enviar correo</string>
+    <string name="email_subject">Consulta desde HairCare</string>
+    <string name="no_app">No hay una aplicación disponible</string>
+
+    <!-- Preferencias -->
+    <string name="language_preference">Idioma (Español/Inglés)</string>
+    <string name="theme_preference">Modo (Claro/Oscuro)</string>
+    <string name="notification_preference">Notificaciones (Push/Email)</string>
+
+    <!-- Productos -->
+    <string name="product_1">Champú hidratante</string>
+    <string name="description_1">Limpia e hidrata el cabello seco.</string>
+
+    <string name="product_2">Aceite de argán</string>
+    <string name="description_2">Aporta nutrición y brillo al cabello.</string>
+
+    <string name="product_3">Mascarilla capilar</string>
+    <string name="description_3">Ayuda a reparar el cabello dañado.</string>
+
+    <string name="product_4">Acondicionador</string>
+    <string name="description_4">Suaviza y facilita el desenredado.</string>
+
+    <string name="product_5">Protector térmico</string>
+    <string name="description_5">Protege el cabello frente al calor.</string>
+
+    <string name="product_6">Sérum capilar</string>
+    <string name="description_6">Ayuda a controlar el encrespamiento.</string>
+
+    <!-- Rutina -->
+    <string name="routine_description">1. Lava tu cabello con champú.\n\n2. Aplica acondicionador.\n\n3. Utiliza una mascarilla semanal.\n\n4. Aplica protector térmico antes del secado.</string>
 
 </resources>

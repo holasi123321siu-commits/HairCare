@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/home_nav_graph"
+    app:startDestination="@id/tabFragment">
+
+    <fragment
+        android:id="@+id/tabFragment"
+        android:name="com.example.haircare.navigation.fragments.TabFragment"
+        android:label="@string/products" />
+
+    <fragment
+        android:id="@+id/routineFragment"
+        android:name="com.example.haircare.navigation.fragments.RoutineFragment"
+        android:label="@string/routine" />
+
+    <fragment
+        android:id="@+id/contactFragment"
+        android:name="com.example.haircare.navigation.fragments.ContactFragment"
+        android:label="@string/contact" />
+
+    <fragment
+        android:id="@+id/preferencesFragment"
+        android:name="com.example.haircare.navigation.fragments.PreferencesFragment"
+        android:label="@string/preferences" />
+
+</navigation>

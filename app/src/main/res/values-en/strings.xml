@@ -1,50 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
 
     <string name="app_name">HairCare</string>
 
-    <!-- Pantalla de bienvenida -->
+    <!-- Welcome -->
     <string name="welcome_title">Your beauty, our passion</string>
     <string name="welcome_description">Discover our hairdressing services and book your appointments quickly and easily.</string>
 
-    <!-- Pantalla de login -->
+    <!-- Login -->
     <string name="login_title">Welcome back</string>
-    <string name="login_description">Log in to HairCare</string>
-    <string name="login">Log in</string>
+    <string name="login_description">Sign in to HairCare</string>
+    <string name="login">Sign in</string>
     <string name="forgot_password">Forgot your password?</string>
 
-    <!-- Pantalla de registro -->
+    <!-- Register -->
     <string name="register_title">Create account</string>
     <string name="register_description">Join HairCare and enjoy our services</string>
     <string name="register">Sign up</string>
     <string name="name">Name</string>
     <string name="confirm_password">Confirm password</string>
 
-    <!-- Pantalla de recuperación -->
+    <!-- Recovery -->
     <string name="recovery_title">Recover password</string>
     <string name="recovery_description">Enter your email address to recover your account.</string>
     <string name="recovery">Request password recovery</string>
     <string name="back_login">Back to login</string>
 
-    <!-- Textos comunes -->
+    <!-- Common texts -->
     <string name="email">Email address</string>
     <string name="password">Password</string>
     <string name="back">Back</string>
 
-    <!-- Errores de validación -->
+    <!-- Validation -->
     <string name="error_name">Enter your name</string>
     <string name="error_email">Invalid email address</string>
     <string name="error_password">Password must contain at least 8 characters</string>
     <string name="error_confirm_password">Passwords do not match</string>
     <string name="error_login">Incorrect email or password</string>
 
-    <!-- Mensajes -->
+    <!-- Messages -->
     <string name="login_success">Login successful</string>
     <string name="register_success">Registration form is valid</string>
     <string name="recovery_success">Recovery request submitted</string>
 
-    <!-- Pantalla Home -->
+    <!-- Home -->
     <string name="home">Home</string>
-
     <string name="back_home">Back to start</string>
+    <string name="hello_blank_fragment">Empty fragment</string>
+
+    <!-- Menus -->
+    <string name="products">Products</string>
+    <string name="all_products">All</string>
+    <string name="favorites">Favorites</string>
+    <string name="routine">Routine</string>
+    <string name="contact">Contact</string>
+    <string name="preferences">Settings</string>
+    <string name="logout">Log out</string>
+    <string name="user">User</string>
+    <string name="search">Search</string>
+    <string name="sort">Sort</string>
+    <string name="add_product">Add product</string>
+    <string name="favorite_product">Mark as favorite</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- Contact -->
+    <string name="call">Call</string>
+    <string name="whatsapp">Send WhatsApp</string>
+    <string name="send_email">Send email</string>
+    <string name="email_subject">HairCare inquiry</string>
+    <string name="no_app">No application available</string>
+
+    <!-- Preferences -->
+    <string name="language_preference">Language (Spanish/English)</string>
+    <string name="theme_preference">Mode (Light/Dark)</string>
+    <string name="notification_preference">Notifications (Push/Email)</string>
+
+    <!-- Products -->
+    <string name="product_1">Moisturizing shampoo</string>
+    <string name="description_1">Cleans and moisturizes dry hair.</string>
+
+    <string name="product_2">Argan oil</string>
+    <string name="description_2">Provides nourishment and shine.</string>
+
+    <string name="product_3">Hair mask</string>
+    <string name="description_3">Helps repair damaged hair.</string>
+
+    <string name="product_4">Conditioner</string>
+    <string name="description_4">Softens and detangles hair.</string>
+
+    <string name="product_5">Heat protector</string>
+    <string name="description_5">Protects hair against heat.</string>
+
+    <string name="product_6">Hair serum</string>
+    <string name="description_6">Helps control frizz.</string>
+
+    <!-- Routine -->
+    <string name="routine_description">1. Wash your hair with shampoo.\n\n2. Apply conditioner.\n\n3. Use a weekly hair mask.\n\n4. Apply heat protector before drying.</string>
 
 </resources>

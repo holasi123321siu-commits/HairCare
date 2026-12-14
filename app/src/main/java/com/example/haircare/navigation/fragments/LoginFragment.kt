@@ -3,6 +3,7 @@ package com.example.haircare.navigation.fragments
 import android.os.Bundle
 import android.view.View
 import android.widget.Toast
+import androidx.core.os.bundleOf
 import androidx.core.widget.doOnTextChanged
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
@@ -23,7 +24,10 @@ class LoginFragment : Fragment(R.layout.fragment_login) {
 
     private val viewModel: LoginViewModel by viewModels()
 
-    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+    override fun onViewCreated(
+        view: View,
+        savedInstanceState: Bundle?
+    ) {
         super.onViewCreated(view, savedInstanceState)
 
         _binding = FragmentLoginBinding.bind(view)
@@ -47,11 +51,22 @@ class LoginFragment : Fragment(R.layout.fragment_login) {
         }
 
         binding.btnRecovery.setOnClickListener {
-            findNavController().navigate(R.id.action_login_to_recovery)
+
+            findNavController().navigate(
+                R.id.action_login_to_recovery
+            )
         }
 
         binding.btnBack.setOnClickListener {
-            findNavController().navigateUp()
+
+            val navController = findNavController()
+
+            if (!navController.navigateUp()) {
+
+                navController.navigate(
+                    R.id.welcomeFragment
+                )
+            }
         }
     }
 
@@ -59,42 +74,65 @@ class LoginFragment : Fragment(R.layout.fragment_login) {
 
         viewLifecycleOwner.lifecycleScope.launch {
 
-            viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
+            viewLifecycleOwner.repeatOnLifecycle(
+                Lifecycle.State.STARTED
+            ) {
 
                 launch {
+
                     viewModel.uiState.collect { state ->
 
-                        if (binding.etEmail.text.toString() != state.email) {
+                        if (binding.etEmail.text.toString()
+                            != state.email
+                        ) {
                             binding.etEmail.setText(state.email)
                         }
 
-                        if (binding.etPassword.text.toString() != state.password) {
-                            binding.etPassword.setText(state.password)
+                        if (binding.etPassword.text.toString()
+                            != state.password
+                        ) {
+                            binding.etPassword.setText(
+                                state.password
+                            )
                         }
 
                         binding.tilEmail.error =
-                            state.emailError?.let { getString(it) }
+                            state.emailError?.let {
+                                getString(it)
+                            }
 
                         binding.tilPassword.error =
-                            state.passwordError?.let { getString(it) }
+                            state.passwordError?.let {
+                                getString(it)
+                            }
 
                         binding.btnLogin.isEnabled =
-                            state.isLoginEnabled && !state.isLoading
+                            state.isLoginEnabled &&
+                                    !state.isLoading
                     }
                 }
 
                 launch {
+
                     viewModel.uiEvent.collect { event ->
 
                         when (event) {
 
                             LoginUiEvent.NavigateToHome -> {
+
+                                val bundle = bundleOf(
+                                    "user_email" to
+                                            binding.etEmail.text.toString()
+                                )
+
                                 findNavController().navigate(
-                                    R.id.action_login_to_home
+                                    R.id.action_login_to_home,
+                                    bundle
                                 )
                             }
 
                             is LoginUiEvent.ShowError -> {
+
                                 Toast.makeText(
                                     requireContext(),
                                     event.messageResId,

@@ -32,8 +32,8 @@
         <action
             android:id="@+id/action_login_to_home"
             app:destination="@id/homeFragment"
-            app:popUpTo="@id/welcomeFragment"
-            app:popUpToInclusive="true" />
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="false" />
 
     </fragment>
 
@@ -52,9 +52,14 @@
         android:name="com.example.haircare.navigation.fragments.HomeFragment"
         android:label="@string/home">
 
+        <argument
+            android:name="user_email"
+            app:argType="string"
+            android:defaultValue="" />
+
         <action
-            android:id="@+id/action_home_to_welcome"
-            app:destination="@id/welcomeFragment"
+            android:id="@+id/action_home_to_login"
+            app:destination="@id/loginFragment"
             app:popUpTo="@id/homeFragment"
             app:popUpToInclusive="true" />
 
